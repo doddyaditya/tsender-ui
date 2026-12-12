@@ -1,5 +1,3 @@
-"use client"
-
 import { ConnectButton } from "@rainbow-me/rainbowkit"
 import { FaGithub } from "react-icons/fa"
 
